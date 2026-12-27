@@ -2,6 +2,8 @@
 
 MergeMap is a local, beginner friendly open source contributor analytics dashboard. It uses public GitHub data and does not need a database, API key, login, or paid service.
 
+PUBLIC URL: https://mergemap-dashboard.vercel.app/
+
 ## Features
 
 - GitHub profile and public repository details
